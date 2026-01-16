@@ -1,0 +1,92 @@
+/* GLOBAL STYLES - demonstrates cascading behavior */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER STYLING */
+.profile-header {
+    background-color: #2c3e50;
+    color: white;
+
+    /* Box Model */
+    padding: 20px;
+    border-bottom: 5px solid #1a252f;
+    text-align: center;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 120px;
+    height: 120px;
+
+    /* Box Model */
+    border: 4px solid white;
+    padding: 4px;
+    margin-bottom: 10px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* NAVIGATION */
+.navigation {
+    background-color: #34495e;
+
+    /* Box Model */
+    padding: 10px;
+    margin-bottom: 20px;
+
+    text-align: center;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+
+    /* Box Model */
+    margin: 0 10px;
+    padding: 6px 10px;
+}
+
+.navigation a:hover {
+    background-color: #1abc9c;
+    border-radius: 4px;
+}
+
+/* SECTION BOX STYLE */
+.box {
+    background-color: white;
+
+    /* CSS Box Model clearly used */
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #ddd;
+
+    border-radius: 6px;
+}
+
+/* SECTION HEADINGS */
+.box h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* LIST STYLING */
+ul {
+    padding-left: 20px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+
+    /* Box Model */
+    margin-top: 20px;
+    padding: 15px;
+
+    text-align: center;
+}
